@@ -32,6 +32,3 @@ There are multiple ways to download and install the official app required to con
 If it fails to auto-connect, perform the following steps:
 * **Disable your cellular data** entirely.
 * Manually open your phone's network settings, select the **Laika** Wi-Fi network, and enter the password you just configured.
-
-### Method B: Wi-Fi Mode
-* 🚧 **Work In Progress (WIP)** 🚧
