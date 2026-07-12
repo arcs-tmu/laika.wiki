@@ -22,7 +22,7 @@ The software remote features pre-programmed macros categorized below:
 | **Rage Mode** | Maximizes current to the joint motors to significantly increase movement and steering speed across rough terrain. |
 
 > ‼️ **CAUTION** ‼️
-> **Rage Mode** fully unleashes the potential of the joint motors. If used improperly or in tight/obstructed spaces, **severe hardware damage can occur**. Use this mode with extreme caution and only in wide-open, outdoor environments.
+> **Rage Mode**: If used improperly or in tight/obstructed spaces, **severe hardware damage can occur**. Use this mode with extreme caution and only in wide-open, outdoor environments.
 
 ---
 
