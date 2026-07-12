@@ -4,41 +4,19 @@ This guide details how to install and configure the official Unitree ROS2 enviro
 
 ### Reference Material
 
-* **Official Website:** [[ROS2 Documentation](https://www.ros.org/)](https://www.ros.org/)
-* **Source Repository:** [[Unitree ROS2 GitHub Repository](https://github.com/unitreerobotics/unitree_ros2)](https://github.com/unitreerobotics/unitree_ros2)
+* **Official Website:** [ROS2 Documentation](https://www.ros.org/)
+* **Source Repository:** [Unitree ROS2 GitHub Repository](https://github.com/unitreerobotics/unitree_ros2)
 
 ---
 
 ## Part 1: Deployment Strategies (Onboard vs. Laptop)
 
-Before configuration, weigh the trade-offs based on your current mission parameters:
+Before configuration, weigh the trade-offs based on your current parameters:
 
-### Option 1: Run ROS2 Onboard (Directly on the Robot)
-
-* **Pros:** * **Fully Autonomous:** The robot is self-contained and operates entirely detached from a laptop or base station after deployment.
-* **Ultra-Low Latency:** Minimum network latency between sensor data ingestion (perception) and actuator response (control loops).
-* **Best For:** Outdoor field testing, long-range SLAM navigation, vision-based object tracking, and edge AI inference.
-
-
-* **Cons:** * Limited computing constraints compared to a desktop workstation.
-* More cumbersome debugging workflow (relying on SSH terminals, remote logs, and headless configurations).
-* Intensive package compilations can be slow.
-* Custom workloads face resource contention (CPU/RAM sharing) with core proprietary systems.
-
-
-
-### Option 2: Run ROS2 Offboard (On Your Laptop Workstation)
-
-* **Pros:**
-* **Superior Developer Experience:** Immediate access to rapid-feedback graphical debugging suites like RViz, Foxglove Studio, and localized IDE debuggers.
-* Faster workspace builds (`colcon build`) and painless third-party package installations.
-* Zero risk of destabilizing the robot’s core underlying factory OS files.
-
-
-* **Cons:**
-* **Network Dependent:** Requires an uninterrupted wireless connection to the robot's local AP or router network.
-* Susceptible to high packet latency or signal dropouts, which can abruptly halt autonomous safety routines.
-* The robot is not self-contained; edge processing is throttled by your local wireless network bandwidth.
+| Deployment Option | Pros | Cons | Best For |
+| :--- | :--- | :--- | :--- |
+| **Option 1: Onboard**<br>*(Directly on the Robot)* | • **Fully Autonomous:** The robot is self-contained and operates entirely detached from a laptop or base station after deployment.<br><br>• **Ultra-Low Latency:** Minimum network latency between sensor data ingestion (perception) and actuator response (control loops). | • **Hardware Constraints:** Limited computing constraints compared to a desktop workstation.<br><br>• **Complex Debugging:** More cumbersome debugging workflow (relying on SSH terminals, remote logs, and headless configurations).<br><br>• **Slow Build Times:** Intensive package compilations can be slow.<br><br>• **Resource Contention:** Custom workloads face CPU/RAM sharing with core proprietary systems. | • Outdoor field testing<br>• Long-range SLAM navigation<br>• Vision-based object tracking<br>• Edge AI inference |
+| **Option 2: Offboard**<br>*(On Your Laptop Workstation)* | • **Superior Dev Experience:** Immediate access to rapid-feedback graphical debugging suites like RViz, Foxglove Studio, and localized IDE debuggers.<br><br>• **Fast Compilations:** Faster workspace builds (`colcon build`) and painless third-party package installations.<br><br>• **Safe Environment:** Zero risk of destabilizing the robot’s core underlying factory OS files. | • **Network Dependent:** Requires an uninterrupted wireless connection to the robot's local AP or router network.<br><br>• **Connection Risks:** Susceptible to high packet latency or signal dropouts, which can abruptly halt autonomous safety routines.<br><br>• **Bandwidth Limited:** The robot is not self-contained; edge processing is throttled by your local wireless network bandwidth. | • Rapid prototyping & simulation<br>• Heavy graphical debugging (RViz/Foxglove)<br>• Algorithm tuning in controlled, Wi-Fi-stable environments |
 
 
 
@@ -98,16 +76,24 @@ ifconfig
 
 
 *Take note of the exact hardware interface string designation (on this platform, it is typically labeled `eth0`).*
+
 3. Edit the custom configuration initialization script using your newly installed editor:
 ```bash
 vim unitree_ros2/setup.sh
 
 ```
 
-
 4. Find the network interface variable mapping line and update it with your confirmed interface name (e.g., `eth0`). Save and exit the file.
 
+```bash
+<CycloneDDS><Domain><General><Interfaces>
+<NetworkInterface name="YOUR_INTERFACE"/>
+</Interfaces></General></Domain></CycloneDDS>'
+```
+
 > 💡 **Implementation Note:** Depending on your current system setup, check your global environment paths. You may need to open your persistent system initialization configuration (`vim ~/.bashrc`) and comment out or adjust any pre-existing hardcoded environment conflicts at the bottom of the file to ensure the new ROS2 scripts source cleanly.
+<img width="700" src="https://github.com/user-attachments/assets/c43ef686-a6e0-4535-8248-fcbbdc934076" />
+
 
 ---
 
