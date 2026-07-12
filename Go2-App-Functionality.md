@@ -21,8 +21,9 @@ The software remote features pre-programmed macros categorized below:
 | **Pose** | In-place manual articulation and joint manipulation of individual limbs. |
 | **Rage Mode** | Maximizes current to the joint motors to significantly increase movement and steering speed across rough terrain. |
 
-> ‼️ **CAUTION** ‼️
-> **Rage Mode**: If used improperly or in tight/obstructed spaces, **severe hardware damage can occur**. Use this mode with extreme caution and only in wide-open, outdoor environments.
+‼️ **CAUTION** ‼️
+
+**Rage Mode**: If used improperly or in tight/obstructed spaces, **severe hardware damage can occur**. Use this mode with extreme caution and only in wide-open, outdoor environments.
 
 ---
 
