@@ -2,6 +2,8 @@
 
 This guide details how to install and configure the official Unitree ROS2 environment on the Go2 platform. Because we are working with the **Go2 EDU** edition, you have the flexibility to deploy and run your autonomy stack either directly on the robot’s onboard hardware or offloaded onto an external workstation.
 
+> Note: these are the instructions for setting up the Unitree ROS2 package at the time of writing. For the most up-to date information follow the official documentation for the repository: https://github.com/unitreerobotics/unitree_ros2/blob/master/README.md.
+
 ### Reference Material
 
 * **Official Website:** [ROS2 Documentation](https://www.ros.org/)
