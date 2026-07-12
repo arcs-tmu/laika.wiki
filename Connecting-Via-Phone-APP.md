@@ -2,7 +2,7 @@
 
 There are multiple ways to download and install the official app required to control the robot dog.
 
-### ⚠️ WARNING ⚠️
+### ‼️ **CAUTION** ‼️
 **You must unbind your device before finishing your session.** Only one user can be bound to the robot at a time. Failing to unbind will prevent future users from connecting to the robot.
 
 ### Reference Material
