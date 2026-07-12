@@ -23,6 +23,11 @@ There are multiple ways to download and install the official app required to con
 4. Set the *Robot Dog Name* to **Laika** and leave the *Remarks* field empty.
 5. Choose your preferred binding method below (AP Mode or Wi-Fi Mode).
 
+<div style="display: flex; justify-content: center; gap: 20px; align-items: center;">
+<img width="40%" src="https://github.com/user-attachments/assets/5834f87a-f5bc-408b-8653-3c64b53620ca" />
+<img width="40%" src="https://github.com/user-attachments/assets/6f49674a-6882-49c4-b1c9-82931574b78e" />
+</div>
+
 ### Method A: AP Mode (Access Point / Hotspot)
 1. Set up the local network settings for the robot dog:
    * **Name:** `Laika`
