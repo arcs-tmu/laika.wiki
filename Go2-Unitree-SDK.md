@@ -2,50 +2,23 @@
 
 This section provides a step-by-step technical guide for setting up and compiling the official Unitree SDK2 library directly on the Go2's onboard computer. This enables low-level development, sensor data collection, and custom locomotion programming.
 
-### Reference Material & Documentation
+> Note: these are the instructions for setting up the Unitree SDK2 package at the time of writing. For the most up-to date information follow the official documentation for the repository: https://github.com/unitreerobotics/unitree_sdk2/blob/main/README.md.
 
-* **Official Developer Portal:** [[Unitree Developer Home](https://support.unitree.com/home/en/developer/about_Go2)](https://support.unitree.com/home/en/developer/about_Go2)
-* **SDK Source Code:** [[Unitree SDK2 GitHub Repository](https://github.com/unitreerobotics/unitree_sdk2)](https://github.com/unitreerobotics/unitree_sdk2)
-* **URDF & SDK Assets:** [[Unitree Obtaining SDK Resources](https://support.unitree.com/home/en/developer/Obtain%20SDK)](https://support.unitree.com/home/en/developer/Obtain%20SDK)
+### Reference Material
+
+* **Official Developer Portal:** [Unitree Developer Home](https://support.unitree.com/home/en/developer/about_Go2)
+* **SDK Source Code:** [Unitree SDK2 GitHub Repository](https://github.com/unitreerobotics/unitree_sdk2)
+* **URDF & SDK Assets:** [Unitree Obtaining SDK Resources](https://support.unitree.com/home/en/developer/Obtain%20SDK)
 
 ---
 
 ## Part 1: Establishing the SSH Session
 
-Before installing the SDK, you must establish a secure shell connection to the robot using a wired Ethernet connection.
+Before installing the SDK, you must establish a secure shell connection to the robot using a wired Ethernet or router connection.
 
-1. Open your Host PC's system **Network Settings** and click **`+`** to create a new wired connection.
-2. Change the **IPv4 Settings** tab to **Manual**.
-3. Configure the static address mapping:
-* **IP Address:** `192.168.123.5` *(This maps your Host PC interface)*
-* **Netmask:** `24` *(or 255.255.255.0)*
+https://github.com/arcs-tmu/Go2_Docker/wiki/Connecting-Via-Ethernet
 
-
-4. Save the configuration, restart your network interface, and open a local terminal.
-5. Confirm your interface status:
-```bash
-ifconfig
-
-```
-
-
-6. Verify physical packet communication by pinging the Go2:
-```bash
-ping 192.168.123.18
-
-```
-
-
-7. Log into the robot's onboard computer via SSH:
-```bash
-ssh -X unitree@192.168.123.18
-
-```
-
-
-8. Enter the default password when prompted: `123`
-
----
+https://github.com/arcs-tmu/Go2_Docker/wiki/Connecting-Via-Router
 
 ## Part 2: Library Installation & Environment Setup
 
@@ -141,7 +114,7 @@ To confirm low-level motor loop overrides, you can trigger a pre-compiled motion
 
 ---
 
-## Reference Appendix
+## Appendix
 
 ### General System Acronyms
 
