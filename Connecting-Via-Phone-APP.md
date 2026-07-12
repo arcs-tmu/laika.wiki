@@ -1,15 +1,17 @@
 # Connecting Via Phone App
 
-There are multiple ways to download and install the official app required to control the robot dog:
+There are multiple ways to download and install the official app required to control the robot dog.
+
+### ⚠️ WARNING ⚠️
+**You must unbind your device before finishing your session.** Only one user can be bound to the robot at a time. Failing to unbind will prevent future users from connecting to the robot.
+
+### Reference Material
 
 * **Option 1:** [Unitree GO App Notion Guide](https://indrorobotics.notion.site/Unitree-GO-App-d460d718b37e4393a616cab80cf11a40)
 * **Option 2:** [Quadruped.de App Binding Documentation](https://www.docs.quadruped.de/projects/go2/html/controller.html#app-binding)
 * **Option 3:** Search for **“Unitree Go”** directly on the Google Play Store or Apple App Store.
 
 > 💡 **Note:** The Unitree GO App includes a built-in section for *Courses and Guides* detailing how to operate both the Go2 and the app features.
-
-### ⚠️ WARNING ⚠️
-**You must unbind your device before finishing your session.** Only one user can be bound to the robot at a time. Failing to unbind will prevent future users from connecting to the robot.
 
 ---
 
