@@ -4,9 +4,9 @@ If you need to interface directly with the robot's onboard computer for developm
 
 ### Reference Material
 
-* **Option 1:** [Quadruped.de ROS2 Driver Documentation](https://www.docs.quadruped.de/projects/go2/html/go2_ros2_driver.html)
-* **Option 2:** [Indro Robotics Connection Guide](https://indrorobotics.notion.site/How-to-connect-with-GO2-1d51bb7999b280b6b1c1c7107cd8dae0#1d61bb7999b280c8981fcaafc5b71def)
-* **Option 3:** [Indro Robotics FAQ Section](https://indrorobotics.notion.site/FAQ-fa4c7ee25aff42989c60b57ae1bf44e2#3561bb7999b280a1941ad56726338997)
+* [Quadruped.de ROS2 Driver Documentation](https://www.docs.quadruped.de/projects/go2/html/go2_ros2_driver.html)
+* [Indro Robotics Connection Guide](https://indrorobotics.notion.site/How-to-connect-with-GO2-1d51bb7999b280b6b1c1c7107cd8dae0#1d61bb7999b280c8981fcaafc5b71def)
+* [Indro Robotics FAQ Section](https://indrorobotics.notion.site/FAQ-fa4c7ee25aff42989c60b57ae1bf44e2#3561bb7999b280a1941ad56726338997)
 
 ---
 
