@@ -35,4 +35,4 @@ If it fails to auto-connect, perform the following steps:
 * **Disable your cellular data** entirely.
 * Manually open your phone's network settings, select the **Laika** Wi-Fi network, and enter the password you just configured.
 
-> Functionality of the App is documented here: https://github.com/arcs-tmu/Go2_Docker/wiki/Connecting-Via-Phone-APP
+> Functionality of the App is documented [here](https://github.com/arcs-tmu/Go2_Docker/wiki/Go2-App-Functionality).
