@@ -1,6 +1,6 @@
 # Robot Setup & Power Management
 
-This section covers the standard operating procedures for safely powering, shutting down, and recharging the Unitree Go2 EDU hardware platform (*Laika*).
+This section covers the standard operating procedures for safely powering, shutting down, and recharging the Unitree Go2 EDU hardware platform (`Laika`).
 
 ---
 
@@ -17,23 +17,27 @@ To boot the onboard computers and initialize the joint motor controllers, follow
 
 ## 🛑 Powering Off the Go2
 
-Failing to properly park the robot before shutting down can cause it to drop unexpectedly, leading to mechanical joint strain or structural chassis damage.
+‼️ **CAUTION** ‼️
 
-1. **Command the robot to sit:** Use the physical remote controller or the Unitree GO App to command *Laika* into a complete, stable crouched/sitting position.
+Failing to properly park the robot before shutting down can cause it to drop unexpectedly, leading to mechanical joint strain or structural chassis damage. 
+
+1. **Command the robot to sit:** Use the physical remote controller or the Unitree GO App to command `Laika` into a complete, stable crouched/sitting position.
 2. Locate the power button on the side of the chassis.
-3. **Press and hold the power button down** continuously until the status indicator lights completely turn off.
-4. Once the system is entirely powered down and the motors are unpowered, it is safe to remove the battery module from the chassis.
+3. **Press the button once briefly.**
+4. **Press and hold the power button down** continuously until the status indicator lights completely turn off.
+5. Once the system is entirely powered down and the motors are off, it is safe to remove the battery module from the chassis.
 
 ---
 
 ## 🔌 Recharging the Battery
 
-Proper battery management ensures a long lifespan for the robot's power cells and prevents unexpected voltage drops during field testing.
-
 * **Location:** The official Unitree Go2 smart lithium battery charger is stored securely inside the **ARCS Lab**.
-* **Procedure:** 1. Remove the smart battery from the underside of the Go2 chassis.
+* **Procedure:** 
+1. Remove the smart battery from the underside of the Go2 chassis.
 2. Connect the charging cable firmly into the battery's power port.
 3. Plug the charger into a standard wall outlet.
 * **Status Indicator:** Monitor the integrated LED display on the battery. **Wait until all four indicator dots flash green**, signifying that the pack has reached its maximum charge capacity before disconnecting.
+
+> Note: we have two batteries in the lab, it's usually best practice to have one charging and one in-use so they can be swapped.
 
 ---
