@@ -13,6 +13,17 @@ This page documents the integration and testing of standard ROS 2 velocity comma
 The node establishes a bridge between standard ROS 2 control interfaces and the Unitree motion API:
 
 1. **Topic Subscription:** The node **subscribes to the topic we publish to** (typically `/cmd_vel` emitting standard `geometry_msgs/msg/Twist` messages).
+```
+geometry_msgs/Vector3 linear
+  float64 x  # Forward / backward speed
+  float64 y  # Left / right speed (strafe)
+  float64 z  # Up / down speed
+
+geometry_msgs/Vector3 angular
+  float64 x  # Roll rate
+  float64 y  # Pitch rate
+  float64 z  # Yaw rate (turning rate)
+```
 2. **Message Translation:** Upon receiving a velocity command, the subscriber callback extracts linear ($x, y, z$) and angular ($\omega_z$) velocities.
 3. **API Execution:** The node converts these parameters into Unitree API sport mode requests and **makes API calls directly to the robot** to execute the requested movement.
 
