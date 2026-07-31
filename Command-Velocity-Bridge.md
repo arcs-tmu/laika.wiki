@@ -84,6 +84,7 @@ ros2 run unitree_ros2_example cmd_vel_sub_example
 ros2 topic pub /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.2, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}" -1
 ```
 
+The next step is to write a script that runs directly on the robot's onboard computer.
 ---
 
 ## Further Research
@@ -98,7 +99,4 @@ You would need:
 2. Your custom subscriber node.
 3. Any libraries needed for what you want to control (SDK2 if you need Unitree APIs).
 
-## Next Steps
-
-* [ ] **Onboard Deployment Script:** The next step is to write a script that runs directly **on the robot's onboard computer**.
-* [ ] **Local API Execution:** The onboard script will listen to the published `/cmd_vel` ROS 2 topic across the network and execute the Unitree API call locally on the robot. This setup will reduce control latency and remove reliance on remote API client calls.
+---
