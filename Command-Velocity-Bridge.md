@@ -88,7 +88,9 @@ ros2 topic pub /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.2, y: 0.0, z: 0.
 
 ## Further Research
 
-The Go2 does not need ROS 2 or the Unitree SDK installed on the robot to move; its firmware already contains the DDS services that receive commands and control the robot. `unitree_ros2` and `unitree_sdk2` are mainly for your PC/container to create and send the correct DDS messages to the Go2. The robot does not translate CycloneDDS messages through the SDK—the firmware receives DDS messages directly and handles the command execution. If you want a **ROS 2 topic that a subscriber on the Go2 reads and then runs local commands**, you would need to install and run a ROS 2 node on the robot (or another onboard computer connected to the same DDS network). The Go2 firmware itself is not a ROS 2 node and will not subscribe to arbitrary ROS topics.
+The Go2 does not need ROS 2 or the Unitree SDK installed on the robot to move; its firmware already contains the DDS services that receive commands and control the robot. `unitree_ros2` and `unitree_sdk2` are mainly for your PC/container to create and send the correct DDS messages to the Go2. The robot does not translate CycloneDDS messages through the SDK—the firmware receives DDS messages directly and handles the command execution. 
+
+If you want a **ROS 2 topic that a subscriber on the Go2 reads and then runs local commands**, you would need to install and run a ROS 2 node on the robot (or another onboard computer connected to the same DDS network). The Go2 firmware itself is not a ROS 2 node and will not subscribe to arbitrary ROS topics.
 
 You would need:
 
