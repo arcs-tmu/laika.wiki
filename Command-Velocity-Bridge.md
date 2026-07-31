@@ -84,7 +84,8 @@ ros2 run unitree_ros2_example cmd_vel_sub_example
 ros2 topic pub /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.2, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}" -1
 ```
 
-The next step is to write a script that runs directly on the robot's onboard computer.
+*The next step is to write a script that runs directly on the robot's onboard computer.*
+
 ---
 
 ## Further Research
