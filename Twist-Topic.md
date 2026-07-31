@@ -16,13 +16,6 @@ The node establishes a bridge between standard ROS 2 control interfaces and the 
 2. **Message Translation:** Upon receiving a velocity command, the subscriber callback extracts linear ($x, y, z$) and angular ($\omega_z$) velocities.
 3. **API Execution:** The node converts these parameters into Unitree API sport mode requests and **makes API calls directly to the robot** to execute the requested movement.
 
-```
-+---------------------+     geometry_msgs/Twist     +-----------------------+     Unitree SDK / API     +---------------+
-|  ROS 2 Publisher    | --------------------------> |  Bridge Node (PR #21) | ------------------------> | Unitree Robot |
-|  (e.g., Teleop/Nav) |     topic: /cmd_vel         |  (Subscriber Callback)|      API Request Call     | (Motion Ctrl) |
-+---------------------+                             +-----------------------+                           +---------------+
-```
-
 ---
 
 ## Build & Dependency Changes
