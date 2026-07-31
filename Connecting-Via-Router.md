@@ -135,6 +135,8 @@ If factory settings were restored:
 
 ## Troubleshooting & Verification
 
+When testing sometimes even while connected to the router the connection wasn't properly working. One general fix you should always try is restarting your PC, connecting to the TMU-LAIKA-5/2.4G network, and opening the dashboard in an Incognito window.
+
 ### Test 1: Check Connection to the Router
 Run the following command on your workstation terminal:
 ```bash
