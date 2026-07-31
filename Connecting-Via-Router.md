@@ -1,8 +1,6 @@
-# Connecting Via Ethernet & Router Setup
+# Connecting Via Router
 
 ---
-
-## Overview
 
 This guide explains how to connect your workstation/PC to **Laika (Unitree Go2)** using the onboard **GL.iNet GL-BE3600** Wi-Fi 7 router. It also details how to bridge the Go2 router to the **ARCS Lab Wi-Fi network** (`arcs TMU` / `arcs TMU 5G`) so that both your PC and the Go2 maintain high-speed internal communication while tethered to the internet.
 
@@ -20,6 +18,11 @@ This guide explains how to connect your workstation/PC to **Laika (Unitree Go2)*
                                      |  (Workstation)  |      |   (Internet)    |
                                      +-----------------+      +-----------------+
 ```
+
+### Reference Material
+- [Lab Passwords & Credentials](https://arcs-lab-workspace.slack.com/archives/C0BMATU7ARF)
+- [IndroRobotics TMU Router Guide](https://indrorobotics.notion.site/TMUU-GO2-3791bb7999b280a8b35ee20da3731af3)
+- [GL-INET Interface Guide](https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/)
 
 ---
 
@@ -151,11 +154,3 @@ ping 8.8.8.8
 *If unreachable:* Re-check Step 4 to ensure the GL-BE3600 is connected to `arcs TMU` in Repeater mode.
 
 ---
-
-## Related Pages
-- [Lab Passwords & Credentials](https://arcs-lab-workspace.slack.com/archives/C0BMATU7ARF)
-- [Unitree Go2 Software Setup](https://github.com/arcs-tmu/laika/wiki/Software-Setup)
-- [ROS 2 Environment Configuration](https://github.com/arcs-tmu/laika/wiki/ROS2-Configuration)
-
-https://indrorobotics.notion.site/TMUU-GO2-3791bb7999b280a8b35ee20da3731af3
-https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/
