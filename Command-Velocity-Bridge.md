@@ -101,3 +101,7 @@ You would need:
 3. Any libraries needed for what you want to control (SDK2 if you need Unitree APIs).
 
 ---
+
+## Robot Local Implementation
+
+WIP
