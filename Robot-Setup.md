@@ -41,3 +41,9 @@ Failing to properly park the robot before shutting down can cause it to drop une
 > Note: we have two batteries in the lab, it's usually best practice to have one charging and one in-use so they can be swapped.
 
 ---
+
+## Resetting the Firmware
+
+Don't. https://forum.mybotshop.de/t/unitree-go2-factory-reset-error/1075
+
+```
