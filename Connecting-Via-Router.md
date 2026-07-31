@@ -1,9 +1,5 @@
 # Connecting Via Ethernet & Router Setup
 
-> **Repository:** `arcs-tmu/laika`  
-> **Category:** Network Setup & Configuration  
-> **Target Robot:** Unitree Go2 ("Laika")
-
 ---
 
 ## Overview
