@@ -157,7 +157,7 @@ ping 8.8.8.8
 ---
 
 ## Related Pages
-- [Lab Passwords & Credentials](https://github.com/arcs-tmu/laika/wiki/Passwords)
+- [Lab Passwords & Credentials](https://arcs-lab-workspace.slack.com/archives/C0BMATU7ARF)
 - [Unitree Go2 Software Setup](https://github.com/arcs-tmu/laika/wiki/Software-Setup)
 - [ROS 2 Environment Configuration](https://github.com/arcs-tmu/laika/wiki/ROS2-Configuration)
 
