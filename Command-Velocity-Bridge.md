@@ -13,7 +13,7 @@ This page documents the integration and testing of standard ROS 2 velocity comma
 The node establishes a bridge between standard ROS 2 control interfaces and the Unitree motion API:
 
 1. **Topic Subscription:** The node **subscribes to the topic we publish to** (typically `/cmd_vel` emitting standard `geometry_msgs/msg/Twist` messages).
-```
+```xml
 geometry_msgs/Vector3 linear
   float64 x  # Forward / backward speed
   float64 y  # Left / right speed (strafe)
