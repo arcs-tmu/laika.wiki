@@ -123,9 +123,8 @@ If factory settings were restored:
 <div style="display: flex; justify-content: center; gap: 20px; align-items: center;">
 <img width="40%" src="https://github.com/user-attachments/assets/9feadee1-1efa-4931-b636-52a1a04fd493" />
 <img width="40%" src="https://github.com/user-attachments/assets/0fe95319-d3dc-469a-a0e6-618acf8444ba" />
+<p><strong>Figure 1.</strong> The window on the left side is our lab router dashboard, the window on the right is our Go2 mounted router dashboard.</p>
 </div>
-
-**Figure 1.** The window on the left side is our lab router dashboard, the window on the right is our Go2 mounted router dashboard.
 
 ---
 
