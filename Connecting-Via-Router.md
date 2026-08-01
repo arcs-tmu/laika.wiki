@@ -20,7 +20,6 @@ This guide explains how to connect your workstation/PC to **Laika (Unitree Go2)*
 ```
 
 ### Reference Material
-- [Lab Passwords & Credentials](https://arcs-lab-workspace.slack.com/archives/C0BMATU7ARF)
 - [IndroRobotics TMU Router Guide](https://indrorobotics.notion.site/TMUU-GO2-3791bb7999b280a8b35ee20da3731af3)
 - [GL-INET Interface Guide](https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/)
 
@@ -35,7 +34,7 @@ This guide explains how to connect your workstation/PC to **Laika (Unitree Go2)*
   - Ethernet Cable (Cat6 recommended)
 
 - **Passwords & Keys:**
-  > 🔑 **Important:** All Wi-Fi passwords, router admin passwords, and SSH credentials can be found on the private [ARCS Lab Credentials Page](https://github.com/arcs-tmu/laika/wiki/Passwords).
+  > 🔑 **Important:** All Wi-Fi passwords, router admin passwords, and SSH credentials can be found on the private [ARCS Lab Credentials Page](https://arcs-lab-workspace.slack.com/archives/C0BMATU7ARF).
 
 ---
 
