@@ -71,7 +71,7 @@ Once connected to the robot's Wi-Fi network, access the GL-BE3600 web interface:
    ```text
    http://192.168.123.1/#/login
    ```
-3. Enter the router **Admin Password** from the [Credentials Page](https://github.com/arcs-tmu/laika/wiki/Passwords) and log in.
+3. Enter the router **Admin Password** from the credentials page and log in.
 
 ---
 
