@@ -69,6 +69,10 @@ Set the CycloneDDS network interface in the config, as described in the reposito
 | :--- | :--- |
 | Camera plugged into your laptop, no robot connection | `lo` |
 | Connected to the robot through the router or Ethernet | Find it with `ifconfig` or `ip addr` |
+<img width="1198" height="541" alt="image" src="https://github.com/user-attachments/assets/893be69a-f4cf-4b60-977e-4fb80f05ef39" />
+<img width="1285" height="349" alt="image" src="https://github.com/user-attachments/assets/91a0bd1d-8869-4f96-b20e-da17c801f09f" />
+<img width="1251" height="336" alt="image" src="https://github.com/user-attachments/assets/4a7a29b0-2d91-4cc7-aab2-cc692d39f019" />
+
 
 ### 5. Confirm RViz2 runs in the container
 
