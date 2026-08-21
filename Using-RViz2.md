@@ -134,6 +134,8 @@ Click **Add**, then **By topic**, and select the IMU topic. The display draws th
 <!-- Add screenshot here -->
 
 **Figure 3.** _Image needed: the IMU display showing orientation axes._
+<img width="1231" height="720" alt="image" src="https://github.com/user-attachments/assets/30c76ac0-c315-4fd2-8f39-62d22bedc303" />
+<img width="461" height="466" alt="image" src="https://github.com/user-attachments/assets/db9a89d9-b636-4ef9-be2e-2a8d442fe8d6" />
 
 ---
 
