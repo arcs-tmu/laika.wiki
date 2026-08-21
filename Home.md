@@ -21,6 +21,7 @@ Engineering documentation for `Laika`, the Unitree Go2 EDU quadruped at the ARCS
 | Work untethered, with internet | [2.3 Connecting Via Router](2.3-Connecting-Via-Router) |
 | Write code against the robot | [3.2 Go2 Unitree SDK](3.2-Go2-Unitree-SDK) |
 | Use ROS 2 | [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2) |
+| See what the robot is publishing | [Using RViz2](Using-RViz2) |
 | Add or edit a page | [A.1 Template](A.1-Template) |
 
 > **Danger:** Read [1.1 Robot Setup](1.1-Robot-Setup) before you touch the hardware. Shutting the robot down while it is standing drops it and damages the joints.
@@ -42,6 +43,7 @@ Engineering documentation for `Laika`, the Unitree Go2 EDU quadruped at the ARCS
 | [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2) | Procedure | In progress | Installing and configuring `unitree_ros2`. |
 | [Command Velocity Bridge](Command-Velocity-Bridge) | Procedure | In progress | Bridging `/cmd_vel` to Unitree sport mode. |
 | [Setting Up the TF Tree](Setting-Up-the-TF-Tree) | Procedure | In progress | Publishing `/tf` from the Go2 URDF with `robot_state_publisher`. |
+| [Using RViz2](Using-RViz2) | Procedure | In progress | Launching RViz2, adding displays, the IMU plugin. |
 | [Configuring the Intel RealSense D435i Depth Camera](Configuring-the-Intel-RealSense-D435i-Depth-Camera) | Procedure | In progress | Depth camera setup in Docker. Onboard Jetson path has open bugs. |
 | [Utilizing rviz2 to Visualize Point Clouds](Utilizing-rviz2-to-Visualize-Point-Clouds) | Procedure | Not written | Point cloud visualisation. |
 | [A.1 Template](A.1-Template) | Reference | Complete | Page structure, style rules, AI assistant rules. |
