@@ -13,7 +13,29 @@ Every page is one of two types. Pick one before you start writing.
 | Type | Purpose | Example |
 | :--- | :--- | :--- |
 | **Procedure** | The reader performs steps and ends with a working result. | `2.2 Connecting Via Ethernet` |
-| **Reference** | The reader looks something up or learns how a system works. No steps to follow. | `3.2.1 Unitree Package Breakdown and Convention` |
+| **Reference** | The reader looks something up or learns how a system works. No steps to follow. | `3.3 Unitree Package Breakdown and Convention` |
+
+---
+
+## Page Numbering
+
+Every page file name starts with its section number. The number is not repeated in the `# H1` title.
+
+| Section | Covers |
+| :--- | :--- |
+| `1.` | Introduction and hardware handling |
+| `2.` | Connecting to the robot |
+| `3.` | Unitree tooling: the app, the SDK, ROS 2 |
+| `4.` | Control |
+| `5.` | Perception and visualisation |
+| `A.` | Appendix: this template and anything else about the wiki itself |
+
+Rules:
+
+1. A new page takes the next free number in its section, for example `5.5-...`. Do not renumber existing pages to make room.
+2. Stay at two levels. If you need a third, the parent section is doing too much and should be split.
+3. A new section needs a landing page, for example `6.-Navigation.md`, listing its child pages.
+4. Add the page to the index on [Home](Home) in the same commit. The index is maintained by hand.
 
 ---
 
@@ -21,7 +43,7 @@ Every page is one of two types. Pick one before you start writing.
 
 | Section | Procedure | Reference | Notes |
 | :--- | :--- | :--- | :--- |
-| Title (`# H1`) | Required | Required | One per page, matches the file name. |
+| Title (`# H1`) | Required | Required | One per page. Matches the file name without the section number, for example `5.1-Using-RViz2.md` has the title `# Using RViz2`. |
 | Summary paragraph | Required | Required | 1-3 sentences, no heading above it. |
 | Status block | Required | Required | Status, owner, last verified date. End each line with `<br>` so it renders as three lines. |
 | `## Before You Start` | Required | Not used | Hardware, network, prior pages. |
@@ -140,7 +162,7 @@ The terminal prints joint positions, foot force values, and IMU data continuousl
 
 - [Unitree SDK2 repository](https://github.com/unitreerobotics/unitree_sdk2)
 - [Unitree developer portal](https://support.unitree.com/home/en/developer/about_Go2)
-- Related pages: [3.2 Go2 Unitree SDK](3.2-Go2-Unitree-SDK), [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2)
+- Related pages: [3.2 Go2 Unitree SDK](3.2-Go2-Unitree-SDK), [3.4 Go2 Unitree ROS2](3.4-Go2-Unitree-ROS2)
 ````
 
 ---

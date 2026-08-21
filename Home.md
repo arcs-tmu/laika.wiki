@@ -20,8 +20,10 @@ Engineering documentation for `Laika`, the Unitree Go2 EDU quadruped at the ARCS
 | Get a terminal on the onboard computer | [2.2 Connecting Via Ethernet](2.2-Connecting-Via-Ethernet) |
 | Work untethered, with internet | [2.3 Connecting Via Router](2.3-Connecting-Via-Router) |
 | Write code against the robot | [3.2 Go2 Unitree SDK](3.2-Go2-Unitree-SDK) |
-| Use ROS 2 | [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2) |
-| See what the robot is publishing | [Using RViz2](Using-RViz2) |
+| Use ROS 2 | [3.4 Go2 Unitree ROS2](3.4-Go2-Unitree-ROS2) |
+| Move the robot from code | [4. Control](4.-Control) |
+| See what the robot is publishing | [5.1 Using RViz2](5.1-Using-RViz2) |
+| Work with the sensors | [5. Perception and Visualization](5.-Perception-and-Visualization) |
 | Add or edit a page | [A.1 Template](A.1-Template) |
 
 > **Danger:** Read [1.1 Robot Setup](1.1-Robot-Setup) before you touch the hardware. Shutting the robot down while it is standing drops it and damages the joints.
@@ -39,13 +41,15 @@ Engineering documentation for `Laika`, the Unitree Go2 EDU quadruped at the ARCS
 | [3. Unitree Go2 Tooling](3.-Unitree-Go2-Tooling) | Reference | Not written | Overview of the software stacks. |
 | [3.1 Go2 App Functionality](3.1-Go2-App-Functionality) | Reference | Complete | What each screen of the Unitree GO app does. |
 | [3.2 Go2 Unitree SDK](3.2-Go2-Unitree-SDK) | Procedure | Complete | Building `unitree_sdk2` onboard. |
-| [3.2.1 Unitree Package Breakdown and Convention](3.2.1-Unitree-Package-Breakdown-and-Convention) | Reference | Complete | How the SDK, the ROS 2 wrapper, and `sport_mode` fit together. |
-| [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2) | Procedure | In progress | Installing and configuring `unitree_ros2`. |
-| [Command Velocity Bridge](Command-Velocity-Bridge) | Procedure | In progress | Bridging `/cmd_vel` to Unitree sport mode. |
-| [Setting Up the TF Tree](Setting-Up-the-TF-Tree) | Procedure | In progress | Publishing `/tf` from the Go2 URDF with `robot_state_publisher`. |
-| [Using RViz2](Using-RViz2) | Procedure | In progress | Launching RViz2, adding displays, the IMU plugin. |
-| [FAST-LIO on the Go2](FAST-LIO-on-the-Go2) | Procedure | In progress | LiDAR-inertial odometry with the L1. Odometry diverges on movement. |
-| [Configuring the Intel RealSense D435i Depth Camera](Configuring-the-Intel-RealSense-D435i-Depth-Camera) | Procedure | In progress | Depth camera setup in Docker. Onboard Jetson path has open bugs. |
+| [3.3 Unitree Package Breakdown and Convention](3.3-Unitree-Package-Breakdown-and-Convention) | Reference | Complete | How the SDK, the ROS 2 wrapper, and `sport_mode` fit together. |
+| [3.4 Go2 Unitree ROS2](3.4-Go2-Unitree-ROS2) | Procedure | In progress | Installing and configuring `unitree_ros2`. |
+| [4. Control](4.-Control) | Reference | In progress | Section index for movement commands. |
+| [4.1 Command Velocity Bridge](4.1-Command-Velocity-Bridge) | Procedure | In progress | Bridging `/cmd_vel` to Unitree sport mode. |
+| [5. Perception and Visualization](5.-Perception-and-Visualization) | Reference | In progress | Section index for sensors and visualisation. |
+| [5.1 Using RViz2](5.1-Using-RViz2) | Procedure | In progress | Launching RViz2, adding displays, the IMU plugin. |
+| [5.2 Setting Up the TF Tree](5.2-Setting-Up-the-TF-Tree) | Procedure | In progress | Publishing `/tf` from the Go2 URDF with `robot_state_publisher`. |
+| [5.3 Configuring the Intel RealSense D435i Depth Camera](5.3-Configuring-the-Intel-RealSense-D435i-Depth-Camera) | Procedure | In progress | Depth camera setup in Docker. Onboard Jetson path has open bugs. |
+| [5.4 FAST-LIO on the Go2](5.4-FAST-LIO-on-the-Go2) | Procedure | In progress | LiDAR-inertial odometry with the L1. Odometry diverges on movement. |
 | [A.1 Template](A.1-Template) | Reference | Complete | Page structure, style rules, AI assistant rules. |
 
 ### Network legend
