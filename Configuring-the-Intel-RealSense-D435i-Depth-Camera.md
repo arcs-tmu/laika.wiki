@@ -183,6 +183,8 @@ Open a new terminal in the container and start RViz2:
 ```bash
 rviz2
 ```
+<img width="1053" height="487" alt="image" src="https://github.com/user-attachments/assets/15811f53-a288-47d2-a6c4-318b7717cc43" />
+
 
 1. RViz2 opens showing errors. This is expected until you set the frame.
 2. Change **Fixed Frame** from `map` to the frame the camera publishes. It is normally `camera_depth_optical_frame`.
