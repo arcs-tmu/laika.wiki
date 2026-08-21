@@ -256,6 +256,9 @@ sudo docker run -it \
   -e QT_X11_NO_MITSHM=1 \
   arcs-go2
 ```
+<img width="1300" height="693" alt="image" src="https://github.com/user-attachments/assets/ecaa6454-66e5-48a8-b93a-7e6c766f4e8d" />
+<img width="1285" height="752" alt="image" src="https://github.com/user-attachments/assets/4bb3afc3-13ec-4f8e-845b-ac0d8128b8e3" />
+<img width="1285" height="681" alt="image" src="https://github.com/user-attachments/assets/23fa7e44-2e43-49c5-937f-820f3178c0e3" />
 
 ---
 
