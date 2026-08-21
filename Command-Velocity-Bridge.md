@@ -1,19 +1,34 @@
-# ROS 2 `cmd_vel` Bridge Integration Test
+# Command Velocity Bridge
 
-## Overview
+Bridging standard ROS 2 velocity commands to the Unitree motion API, so a `geometry_msgs/Twist` message on `/cmd_vel` moves the robot. This page documents the integration test built on [PR #21 in unitreerobotics/unitree_ros2](https://github.com/unitreerobotics/unitree_ros2/pull/21).
 
-This page documents the integration and testing of standard ROS 2 velocity commands with the Unitree robot platform. Specifically, we are referencing and utilizing **[Pull Request #21 in unitreerobotics/unitree_ros2](https://github.com/unitreerobotics/unitree_ros2/pull/21)** (*"Subscribe to the standard ROS2 cmd_vel topic (`geometry_msgs/Twist`) and convert velocity commands into motion control commands for the Unitree robot"*). 
+> **Status:** In progress <br>
+> **Owner:** _Unassigned_ <br>
+> **Last verified:** _Not verified_
 
-> **Note:** This PR implementation is currently being used as a **test environment** to evaluate ROS 2 message bridging and velocity control behavior on the Unitree platform.
+> **Note:** PR #21 is being used as a test environment for evaluating ROS 2 message bridging and velocity control on the Unitree platform. It is not a lab-approved production setup.
 
 ---
 
-## Control Flow & System Architecture
+## Before You Start
 
-The node establishes a bridge between standard ROS 2 control interfaces and the Unitree motion API:
+- A working `unitree_ros2` install. See [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2).
+- A ROS 2 workspace at `~/ros2_ws`.
+- Read [3.2.1 Unitree Package Breakdown and Convention](3.2.1-Unitree-Package-Breakdown-and-Convention) to understand where `SportClient` sits in the message chain.
 
-1. **Topic Subscription:** The node **subscribes to the topic we publish to** (typically `/cmd_vel` emitting standard `geometry_msgs/msg/Twist` messages).
-```xml
+> **Danger:** Publishing to `/cmd_vel` drives the robot. Clear the space around it, or put it on a test stand, before you publish anything.
+
+---
+
+## Background
+
+### Control flow
+
+The node bridges the standard ROS 2 control interface to the Unitree motion API in three stages.
+
+**1. Topic subscription.** The node subscribes to `/cmd_vel`, carrying `geometry_msgs/msg/Twist`:
+
+```text
 geometry_msgs/Vector3 linear
   float64 x  # Forward / backward speed
   float64 y  # Left / right speed (strafe)
@@ -24,28 +39,34 @@ geometry_msgs/Vector3 angular
   float64 y  # Pitch rate
   float64 z  # Yaw rate (turning rate)
 ```
-2. **Message Translation:** Upon receiving a velocity command, the subscriber callback extracts linear ($x, y, z$) and angular ($\omega_z$) velocities.
-3. **API Execution:** The node converts these parameters into Unitree API sport mode requests and **makes API calls directly to the robot** to execute the requested movement.
+
+**2. Message translation.** The subscriber callback extracts the linear velocities and the yaw rate.
+
+**3. API execution.** The node converts those values into Unitree sport mode requests and sends them to the robot.
+
+### Where the code has to run
+
+The Go2 does not need ROS 2 or the Unitree SDK installed to move. Its firmware already contains the DDS services that receive commands and drive the robot. `unitree_ros2` and `unitree_sdk2` exist so your PC or container can build and send the correct DDS messages. The robot does not translate CycloneDDS messages through the SDK; the firmware receives DDS messages directly.
+
+The Go2 firmware is not a ROS 2 node and will not subscribe to arbitrary ROS topics. For a ROS 2 topic that something on the robot reads and acts on, you need three things on the robot or on another onboard computer sharing its DDS network:
+
+1. A ROS 2 installation.
+2. Your subscriber node.
+3. Any libraries the node needs, including `unitree_sdk2` if you call Unitree APIs.
 
 ---
 
-## Build & Dependency Changes
+## Steps
 
-To support `geometry_msgs/msg/Twist` message types within the package, modifications to both the package manifest (`package.xml`) and the build configuration (`CMakeLists.txt`) are required.
-
-### 1. Dependency Modifications (`package.xml`)
-
-Adding `geometry_msgs` to `package.xml` declares the package's build and runtime dependencies:
+### 1. Declare the dependency in `package.xml`
 
 ```xml
 <depend>geometry_msgs</depend>
 ```
 
-* **Why it's needed:** ROS 2 dependency resolution tools (like `rosdep`) and the `colcon` build system rely on `package.xml` to ensure all required message interfaces are installed in the workspace before compilation. Without this declaration, automated builds and dependency checks will fail.
+`rosdep` and `colcon` read `package.xml` to make sure the required message interfaces are installed before compilation. Without this line, automated builds and dependency checks fail.
 
-### 2. CMake Build Configuration (`CMakeLists.txt`)
-
-The `CMakeLists.txt` file requires explicitly searching for and linking the `geometry_msgs` library:
+### 2. Link the dependency in `CMakeLists.txt`
 
 ```cmake
 # 1. Find the dependency package
@@ -59,49 +80,55 @@ ament_target_dependencies(cmd_vel_node
 )
 ```
 
-* **Why it's needed:** 
-  * `find_package(geometry_msgs REQUIRED)` ensures CMake locates the required header files (e.g., `#include <geometry_msgs/msg/twist.hpp>`) and binary dependencies on the host system.
-  * `ament_target_dependencies(...)` links the ROS 2 standard message type libraries to C++ targets so the compiler can properly build subscriber callbacks that accept `geometry_msgs::msg::Twist`.
+`find_package(geometry_msgs REQUIRED)` lets CMake locate the headers, such as `#include <geometry_msgs/msg/twist.hpp>`, and the binary dependencies. `ament_target_dependencies` links the message libraries to the C++ target so the compiler can build a callback that accepts `geometry_msgs::msg::Twist`.
 
----
-
-## Usage & Testing
-
-To compile and test the node locally:
+### 3. Build and source the workspace
 
 ```bash
-# Build the workspace
 cd ~/ros2_ws
 colcon build --packages-select unitree_ros2_example
-
-# Source the workspace
 source install/setup.bash
+```
 
-# Run the test node
+### 4. Run the node
+
+```bash
 ros2 run unitree_ros2_example cmd_vel_sub_example
+```
 
-# In a separate terminal, publish a test velocity command:
+### 5. Publish a test command
+
+In a second terminal:
+
+```bash
 ros2 topic pub /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.2, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}" -1
 ```
 
-*The next step is to write a script that runs directly on the robot's onboard computer.*
+---
+
+## Verification
+
+The robot walks forward when the command is published. The node's terminal logs the received velocity.
 
 ---
 
-## Further Research
+## Troubleshooting
 
-The Go2 does not need ROS 2 or the Unitree SDK installed on the robot to move; its firmware already contains the DDS services that receive commands and control the robot. `unitree_ros2` and `unitree_sdk2` are mainly for your PC/container to create and send the correct DDS messages to the Go2. The robot does not translate CycloneDDS messages through the SDK—the firmware receives DDS messages directly and handles the command execution. 
-
-If you want a **ROS 2 topic that a subscriber on the Go2 reads and then runs local commands**, you would need to install and run a ROS 2 node on the robot (or another onboard computer connected to the same DDS network). The Go2 firmware itself is not a ROS 2 node and will not subscribe to arbitrary ROS topics.
-
-You would need:
-
-1. A ROS 2 installation on the robot (or run the node in a container on the robot).
-2. Your custom subscriber node.
-3. Any libraries needed for what you want to control (SDK2 if you need Unitree APIs).
+> **Status:** Not written yet. Add symptoms here as they come up.
 
 ---
 
 ## Robot Local Implementation
 
-WIP
+> **Status:** Not written yet.
+
+The next step is a script that runs directly on the robot's onboard computer rather than on a host PC.
+
+---
+
+## Reference
+
+- [PR #21, cmd_vel subscriber](https://github.com/unitreerobotics/unitree_ros2/pull/21)
+- [unitree_ros2 repository](https://github.com/unitreerobotics/unitree_ros2)
+- [geometry_msgs/Twist message definition](https://docs.ros.org/en/humble/p/geometry_msgs/msg/Twist.html)
+- Related pages: [3.2.1 Unitree Package Breakdown and Convention](3.2.1-Unitree-Package-Breakdown-and-Convention), [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2)

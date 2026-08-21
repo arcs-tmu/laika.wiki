@@ -23,7 +23,7 @@ Every page is one of two types. Pick one before you start writing.
 | :--- | :--- | :--- | :--- |
 | Title (`# H1`) | Required | Required | One per page, matches the file name. |
 | Summary paragraph | Required | Required | 1-3 sentences, no heading above it. |
-| Status block | Required | Required | Status, owner, last verified date. |
+| Status block | Required | Required | Status, owner, last verified date. End each line with `<br>` so it renders as three lines. |
 | `## Before You Start` | Required | Not used | Hardware, network, prior pages. |
 | `## Steps` | Required | Not used | Numbered `### H3` sub-headings. |
 | `## Verification` | Required | Not used | How the reader confirms success. |
@@ -71,9 +71,9 @@ Copy everything inside the block below into a new page.
 
 One to three sentences stating what this page covers and what the reader will have at the end.
 
-> **Status:** Complete | In progress | Not written yet
-> **Owner:** Name
-> **Last verified:** YYYY-MM-DD, Go2 firmware x.y.z / Ubuntu 20.04
+> **Status:** Complete / In progress / Not written yet <br>
+> **Owner:** Name <br>
+> **Last verified:** YYYY-MM-DD, Go2 firmware x.y.z, Ubuntu 20.04
 
 ---
 
