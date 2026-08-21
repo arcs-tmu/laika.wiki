@@ -81,6 +81,11 @@ rviz2
 ```
 
 An RViz2 window opens on your host display. If it does not, go to Troubleshooting before continuing.
+<img width="1289" height="260" alt="image" src="https://github.com/user-attachments/assets/bc51b47b-9420-4819-afa0-e4f3094ed499" />
+If it gives the above error, it means that we did not grant the permission the open the new window for the GUI thing.
+Go out of the container and run "xhost +local:" to grant the permission. 
+<img width="1223" height="84" alt="image" src="https://github.com/user-attachments/assets/e8187faa-7600-4447-8b02-9432f989f044" />
+
 
 ### 6. Install librealsense
 
