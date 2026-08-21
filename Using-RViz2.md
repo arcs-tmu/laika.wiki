@@ -164,4 +164,4 @@ RViz2 opens, the Fixed Frame dropdown lists real frames, and a display added fro
 - [RViz user guide](https://docs.ros.org/en/humble/Tutorials/Intermediate/RViz/RViz-User-Guide/RViz-User-Guide.html)
 - [imu_tools package index](https://index.ros.org/p/imu_tools/)
 - [imu_tools repository index](https://index.ros.org/r/imu_tools/)
-- Related pages: [Setting Up the TF Tree](Setting-Up-the-TF-Tree), [Configuring the Intel RealSense D435i Depth Camera](Configuring-the-Intel-RealSense-D435i-Depth-Camera), [Utilizing rviz2 to Visualize Point Clouds](Utilizing-rviz2-to-Visualize-Point-Clouds)
+- Related pages: [Setting Up the TF Tree](Setting-Up-the-TF-Tree), [Configuring the Intel RealSense D435i Depth Camera](Configuring-the-Intel-RealSense-D435i-Depth-Camera)

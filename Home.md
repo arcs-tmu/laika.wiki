@@ -44,8 +44,8 @@ Engineering documentation for `Laika`, the Unitree Go2 EDU quadruped at the ARCS
 | [Command Velocity Bridge](Command-Velocity-Bridge) | Procedure | In progress | Bridging `/cmd_vel` to Unitree sport mode. |
 | [Setting Up the TF Tree](Setting-Up-the-TF-Tree) | Procedure | In progress | Publishing `/tf` from the Go2 URDF with `robot_state_publisher`. |
 | [Using RViz2](Using-RViz2) | Procedure | In progress | Launching RViz2, adding displays, the IMU plugin. |
+| [FAST-LIO on the Go2](FAST-LIO-on-the-Go2) | Procedure | In progress | LiDAR-inertial odometry with the L1. Odometry diverges on movement. |
 | [Configuring the Intel RealSense D435i Depth Camera](Configuring-the-Intel-RealSense-D435i-Depth-Camera) | Procedure | In progress | Depth camera setup in Docker. Onboard Jetson path has open bugs. |
-| [Utilizing rviz2 to Visualize Point Clouds](Utilizing-rviz2-to-Visualize-Point-Clouds) | Procedure | Not written | Point cloud visualisation. |
 | [A.1 Template](A.1-Template) | Reference | Complete | Page structure, style rules, AI assistant rules. |
 
 ### Network legend

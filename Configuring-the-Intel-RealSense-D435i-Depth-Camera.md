@@ -284,7 +284,7 @@ sudo docker run -it \
 - [realsense-ros repository](https://github.com/realsenseai/realsense-ros)
 - [librealsense Linux distribution guide](https://github.com/realsenseai/librealsense/blob/master/doc/distribution_linux.md#installing-the-packages)
 - [librealsense Jetson installation guide](https://github.com/realsenseai/librealsense/blob/master/doc/installation_jetson.md)
-- Related pages: [Utilizing rviz2 to Visualize Point Clouds](Utilizing-rviz2-to-Visualize-Point-Clouds), [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2)
+- Related pages: [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2)
 
 ### Open upstream issues
 

@@ -161,4 +161,4 @@ Connecting the odometry output to a `map` or `odom` frame is a separate problem 
 - [unitree_ros repository](https://github.com/unitreerobotics/unitree_ros)
 - [unitree_ros2 repository](https://github.com/unitreerobotics/unitree_ros2)
 - [Obtaining URDF and SDK resources](https://support.unitree.com/home/en/developer/Obtain%20SDK)
-- Related pages: [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2), [Configuring the Intel RealSense D435i Depth Camera](Configuring-the-Intel-RealSense-D435i-Depth-Camera), [Utilizing rviz2 to Visualize Point Clouds](Utilizing-rviz2-to-Visualize-Point-Clouds)
+- Related pages: [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2), [Configuring the Intel RealSense D435i Depth Camera](Configuring-the-Intel-RealSense-D435i-Depth-Camera)
