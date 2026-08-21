@@ -41,6 +41,7 @@ Engineering documentation for `Laika`, the Unitree Go2 EDU quadruped at the ARCS
 | [3.2.1 Unitree Package Breakdown and Convention](3.2.1-Unitree-Package-Breakdown-and-Convention) | Reference | Complete | How the SDK, the ROS 2 wrapper, and `sport_mode` fit together. |
 | [3.3 Go2 Unitree ROS2](3.3-Go2-Unitree-ROS2) | Procedure | In progress | Installing and configuring `unitree_ros2`. |
 | [Command Velocity Bridge](Command-Velocity-Bridge) | Procedure | In progress | Bridging `/cmd_vel` to Unitree sport mode. |
+| [Setting Up the TF Tree](Setting-Up-the-TF-Tree) | Procedure | In progress | Publishing `/tf` from the Go2 URDF with `robot_state_publisher`. |
 | [Configuring the Intel RealSense D435i Depth Camera](Configuring-the-Intel-RealSense-D435i-Depth-Camera) | Procedure | In progress | Depth camera setup in Docker. Onboard Jetson path has open bugs. |
 | [Utilizing rviz2 to Visualize Point Clouds](Utilizing-rviz2-to-Visualize-Point-Clouds) | Procedure | Not written | Point cloud visualisation. |
 | [A.1 Template](A.1-Template) | Reference | Complete | Page structure, style rules, AI assistant rules. |
